@@ -6,7 +6,7 @@
 
 ## 目标
 
-- 兴趣驱动，系统掌握 Web 安全与 Pwn
+- 兴趣驱动，从 Web 渗透入门，走向红队
 - 参加 CTF 比赛
 - 漏洞赏金（SRC / HackerOne / Bugcrowd）
 
@@ -21,9 +21,15 @@
 | [`writeups/bugbounty/`](writeups/bugbounty/) | 已公开 / 已修复漏洞的复盘（脱敏） |
 | [`tools/`](tools/) | 自己写的小脚本 |
 
+## 从这里开始
+
+- 🗺️ [总路线：Web 渗透 → 红队](plan/roadmap.md)（含免费课程和视频资源）
+- 📖 [术语表（小白版）](notes/glossary.md)：每个软件、名词是干什么的
+
 ## 进度
 
-- [ ] 第 1 个月：Web 打底 + CTF 入门 → [计划](plan/month-01.md)
+- [ ] 第 0 周：补概念 → [指南](plan/week-00-basics.md)
+- [ ] 第 1 个月：Web 打底 + CTF 入门 → [计划](plan/month-01.md) · [第 1 周指南](plan/week-01-guide.md)
 - [ ] 第 2 个月
 - [ ] 第 3 个月
 
