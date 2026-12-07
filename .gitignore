@@ -1,8 +1,13 @@
 .DS_Store
-.obsidian/workspace*
 .vscode/
 *.pyc
 __pycache__/
 .env
 *.pcap
 *.pcapng
+
+# Obsidian：只同步配置和插件，不同步各设备自己的界面状态
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
